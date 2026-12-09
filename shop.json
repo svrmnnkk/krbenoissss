@@ -1,0 +1,90 @@
+[
+  {
+    "id": "1",
+    "title": "Картина Бенуа",
+    "vendor_code": "111",
+    "description": "Очень красивая",
+    "price": 100000000,
+    "img": "./images/1.jpg"
+  },
+  {
+    "id": "2",
+    "title": "Картина Бенуа",
+    "vendor_code": "222",
+    "description": "Невероятная",
+    "price": 102000,
+    "img": "./images/2.jpg"
+  },
+  {
+    "id": "3",
+    "title": "Картина Бенуа",
+    "vendor_code": "333",
+    "description": "Прекрасная",
+    "price": 10000,
+    "img": "./images/3.jpg"
+  },
+  {
+    "id": "4",
+    "title": "Картина Бенуа",
+    "vendor_code": "444",
+    "description": "Восхитительная",
+    "price": 143000,
+    "img": "./images/4.jpg"
+  },
+  {
+    "id": "5",
+    "title": "Картина Бенуа",
+    "vendor_code": "555",
+    "description": "Поразительная",
+    "price": 40000000,
+    "img": "./images/5.jpg"
+  },
+  {
+    "id": "6",
+    "title": "Картина Бенуа",
+    "vendor_code": "4446e",
+    "description": "Превосходная",
+    "price": 490209482,
+    "img": "./images/6.jpg"
+  },
+  {
+    "id": "7",
+    "title": "Картина Бенуа",
+    "vendor_code": "777",
+    "description": "Чудесная",
+    "price": 4092489,
+    "img": "./images/7.jpg"
+  },
+  {
+    "id": "8",
+    "title": "Картина Бенуа",
+    "vendor_code": "888",
+    "description": "Потрясающая",
+    "price": 4902804,
+    "img": "./images/8.jpg"
+  },
+  {
+    "id": "9",
+    "title": "Картина Бенуа",
+    "vendor_code": "999",
+    "description": "И опять красивая",
+    "price": 482402,
+    "img": "./images/9.jpg"
+  },
+  {
+    "id": "10",
+    "title": "Картина Бенуа",
+    "vendor_code": "10000",
+    "description": "И снова",
+    "price": 754893,
+    "img": "./images/10.jpg"
+  },
+  {
+    "id": "11",
+    "title": "Картина Бенуа",
+    "vendor_code": "1100",
+    "description": "И ещё одна",
+    "price": 49827,
+    "img": "./images/11.jpg"
+  }
+]
